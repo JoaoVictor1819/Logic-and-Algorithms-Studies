@@ -20,4 +20,6 @@ print(pesquisa_binaria(minha_lista, 3))  # Saída: 1
 print(pesquisa_binaria(minha_lista, -1))  # Saída: 2
 
 lista = [1, 3, 5, 7, 9]
-print(lista[2])
+print(lista[2]) 
+
+ # Pesquisa binaria estudos
